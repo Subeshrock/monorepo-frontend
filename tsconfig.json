@@ -11,6 +11,9 @@
     },
     {
       "path": "./libs/shared_ui"
+    },
+    {
+      "path": "./libs/shared_i18n"
     }
   ]
 }
